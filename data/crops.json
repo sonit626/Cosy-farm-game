@@ -1,0 +1,41 @@
+{
+  "note": "Alpha 0.5 prototype balance values.",
+  "wheat": {
+    "seed": 18,
+    "growSeconds": 3600,
+    "sell": 28
+  },
+  "oats": {
+    "seed": 22,
+    "growSeconds": 5400,
+    "sell": 34
+  },
+  "barley": {
+    "seed": 25,
+    "growSeconds": 7200,
+    "sell": 38
+  },
+  "corn": {
+    "seed": 35,
+    "growSeconds": 86400,
+    "sell": 76
+  },
+  "milk": {
+    "source": "cow"
+  },
+  "butter": {
+    "source": "creamery"
+  },
+  "cheese": {
+    "source": "creamery"
+  },
+  "feed": {
+    "source": "mill"
+  },
+  "poultry_feed": {
+    "source": "mill"
+  },
+  "flour": {
+    "source": "mill"
+  }
+}

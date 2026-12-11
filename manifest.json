@@ -1,0 +1,9 @@
+{
+  "name": "FarmVille Cosy",
+  "short_name": "FarmVille",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e5",
+  "theme_color": "#78a96b",
+  "icons": []
+}

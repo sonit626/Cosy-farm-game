@@ -1,0 +1,71 @@
+{
+  "barn": {
+    "name": "Schuur",
+    "capacity": 100,
+    "function": "Storage"
+  },
+  "storage": {
+    "name": "Opslagschuur",
+    "capacity": 75,
+    "function": "Storage",
+    "unlockLevel": 5
+  },
+  "creamery": {
+    "name": "Zuivelhuis",
+    "unlockLevel": 4,
+    "recipes": {
+      "butter": {
+        "input": {
+          "milk": 2
+        },
+        "output": {
+          "butter": 1
+        },
+        "durationSeconds": 900
+      },
+      "cheese": {
+        "input": {
+          "milk": 3
+        },
+        "output": {
+          "cheese": 1
+        },
+        "durationSeconds": 1800
+      }
+    }
+  },
+  "mill": {
+    "name": "Voermolen",
+    "unlockLevel": 3,
+    "recipes": {
+      "basic_feed": {
+        "input": {
+          "wheat": 3
+        },
+        "output": {
+          "feed": 3
+        },
+        "durationSeconds": 600
+      },
+      "poultry_feed": {
+        "input": {
+          "corn": 2,
+          "oats": 1
+        },
+        "output": {
+          "poultry_feed": 4
+        },
+        "durationSeconds": 900
+      },
+      "flour": {
+        "input": {
+          "wheat": 2
+        },
+        "output": {
+          "flour": 2
+        },
+        "durationSeconds": 1200
+      }
+    }
+  }
+}

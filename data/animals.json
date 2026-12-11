@@ -1,0 +1,26 @@
+{
+  "chicken": {
+    "product": "egg",
+    "feed": "poultry_feed",
+    "feedPerCycle": 1,
+    "cycleSeconds": 1800
+  },
+  "cow": {
+    "product": "milk",
+    "feed": "feed",
+    "feedPerCycle": 2,
+    "cycleSeconds": 7200
+  },
+  "sheep": {
+    "product": "wool",
+    "feed": "feed",
+    "feedPerCycle": 1,
+    "cycleSeconds": 5400
+  },
+  "pig": {
+    "product": "truffle",
+    "feed": "feed",
+    "feedPerCycle": 2,
+    "cycleSeconds": 10800
+  }
+}
